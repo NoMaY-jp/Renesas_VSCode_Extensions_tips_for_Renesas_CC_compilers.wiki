@@ -1,0 +1,1 @@
+Welcome to the Renesas_VSCode_Extensions_tips_for_Renesas_CC_compilers wiki!
