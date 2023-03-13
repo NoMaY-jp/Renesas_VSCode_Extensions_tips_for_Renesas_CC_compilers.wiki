@@ -8,6 +8,6 @@ CC-RL
 ![](https://github.com/NoMaY-jp/Renesas_VSCode_Extensions_tips_for_Renesas_CC_compilers/wiki/data/renesas_vscode_extension_103.png)<br>
 ![](https://github.com/NoMaY-jp/Renesas_VSCode_Extensions_tips_for_Renesas_CC_compilers/wiki/data/renesas_vscode_extension_104.png)<br>
 
-CC-RJ
+CC-RH
 ![](https://github.com/NoMaY-jp/Renesas_VSCode_Extensions_tips_for_Renesas_CC_compilers/wiki/data/renesas_vscode_extension_105.png)<br>
 ![](https://github.com/NoMaY-jp/Renesas_VSCode_Extensions_tips_for_Renesas_CC_compilers/wiki/data/renesas_vscode_extension_106.png)<br>
